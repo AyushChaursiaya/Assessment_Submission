@@ -1,0 +1,62 @@
+.personItem {
+  padding: 1rem;
+  border: 2px solid #e1e4e9;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: white;
+}
+
+.personItem:hover {
+  border-color: #007bff;
+  background-color: #f8f9fa;
+}
+
+.personItem:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.personItem.selected {
+  border-color: #007bff;
+  background-color: #e7f3ff;
+}
+
+.personHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.5rem;
+}
+
+.personName {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.personRate {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #28a745;
+  background-color: #d4edda;
+  border-radius: 4px;
+  padding: 0.25rem 0.5rem;
+}
+
+.personDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.personRole {
+  color: #888;
+  font-style: italic;
+}
+
+.personLocation {
+  color: #888;
+  font-size: 0.9rem;
+}

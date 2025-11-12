@@ -1,0 +1,8 @@
+.listContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 600px;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
