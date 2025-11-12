@@ -1,7 +1,8 @@
 .app {
   min-height: 100vh;
-  background-color: #f8f9fa;
   padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .header {
@@ -12,7 +13,7 @@
 }
 
 .header h1 {
-  margin: 0 0 0rem 0;
+  margin: 0 0 0.5rem 0;
   color: #333;
   font-size: 2.5rem;
 }
@@ -25,8 +26,9 @@
 
 .controls {
   display: flex;
-  gap: 2px;
-  align-items: flex-end;
+  gap: 2rem;
+  margin: 10px;
+  align-items:center;
   margin-bottom: 2rem;
   flex-wrap: wrap;
 }
@@ -61,22 +63,24 @@
   font-style: italic;
 }
 
+/* Responsive design */
 @media (max-width: 768px) {
   .app {
     padding: 0.5rem;
   }
-
+  
   .controls {
-     flex-direction: column;
-     align-items: stretch;
-     gap: 1rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
   }
-
+  
   .content {
-     grid-template-columns: 1fr;
-     gap: 1rem;
+    grid-template-columns: 1fr;
+    gap: 1rem;
   }
-  .detailSection{
+  
+  .detailSection {
     position: static;
   }
 }

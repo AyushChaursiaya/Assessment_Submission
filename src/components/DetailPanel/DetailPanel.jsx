@@ -1,32 +1,41 @@
-import React from "react";
+import React from 'react';
+import styles from './DetailPanel.module.css';
 
-const DetailPanel = () => {
+const DetailPanel = ({ person, onClose }) => {
   if (!person) return null;
 
   return (
-    <div>
-      <div>
-        <h2>{person.name}</h2>
-        <button onClick={onClick} className="" aria-label="close details panle">
-          X
+    <div className={styles.detailPanel} role="dialog" aria-labelledby="detail-panel-title">
+      <div className={styles.panelHeader}>
+        <h2 id="detail-panel-title">{person.name}</h2>
+        <button
+          onClick={onClose}
+          className={styles.closeButton}
+          aria-label="Close details panel"
+        >
+          ×
         </button>
       </div>
-      <div>
-        <div>
-          <strong>Role: </strong>
+      
+      <div className={styles.panelContent}>
+        <div className={styles.detailRow}>
+          <strong>Role:</strong>
           <span>{person.role}</span>
         </div>
-        <div>
-            <strong>Loction: </strong>
-            <span>{person.loction}</span>
+        
+        <div className={styles.detailRow}>
+          <strong>Location:</strong>
+          <span>{person.location}</span>
         </div>
-        <div>
-            <strong>Rate: </strong>
-            <span>{person.rate}</span>
+        
+        <div className={styles.detailRow}>
+          <strong>Rate:</strong>
+          <span className={styles.rate}>${person.rate}/hr</span>
         </div>
-        <div>
-            <strong>Id: </strong>
-            <span>{person.id}</span>
+        
+        <div className={styles.detailRow}>
+          <strong>ID:</strong>
+          <span>{person.id}</span>
         </div>
       </div>
     </div>
